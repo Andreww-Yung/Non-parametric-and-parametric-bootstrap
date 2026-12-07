@@ -29,7 +29,7 @@ $$t^* = \frac{g^* - \hat{g}}{\widehat{\mathrm{SE}}^*}$$
 
 and forms a 95% confidence interval using the empirical quantiles of t<sup>*</sup>:
 
-$$\hat{g} - t^*_{0.975}\,\widehat{\mathrm{SE}} \;\le\; g \;\le\; \hat{g} - t^*_{0.025}\,\widehat{\mathrm{SE}}$$
+95% CI: [g_hat - t*_0.975 * SE_hat,  g_hat - t*_0.025 * SE_hat]
 
 ## Repository Structure
 
