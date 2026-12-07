@@ -36,7 +36,7 @@ and forms a 95% confidence interval using the empirical quantiles of t<sup>*</su
 ```text
 .
 ├── QC.csv                 # Input dataset containing column Tday
-├── bootstrap_study.R      # Parametric, nonparametric, and bootstrap-t script
+├── Bootstrap.R            # Parametric, nonparametric, and bootstrap-t script
 └── README.md              # Project documentation
 ```
 
